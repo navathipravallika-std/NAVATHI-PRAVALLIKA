@@ -120,8 +120,8 @@ An AI-powered sustainable fashion platform that encourages users to reuse, resty
 ## 📫 Connect With Me
 
 - 💼 LinkedIn: [Add your LinkedIn URL](https://linkedin.com/)
-- 🐙 GitHub: [My GitHub Profile](https://github.com/YOUR_navathipravallika-std)
-- 📧 Email: navathipravallika@gmail.com
+- 🐙 GitHub: [My GitHub Profile](https://github.com/navathipravallika-std/NAVATHI-PRAVALLIKA/blob/main/README.md)
+- 📧 Email: (navathipravallika@gmail.com)
 
 ---
 
